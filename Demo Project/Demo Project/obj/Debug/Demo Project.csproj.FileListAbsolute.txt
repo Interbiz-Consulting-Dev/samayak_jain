@@ -1,0 +1,7 @@
+C:\Users\ibz\source\repos\Demo Project\Demo Project\bin\Debug\Demo Project.exe.config
+C:\Users\ibz\source\repos\Demo Project\Demo Project\bin\Debug\Demo Project.exe
+C:\Users\ibz\source\repos\Demo Project\Demo Project\bin\Debug\Demo Project.pdb
+C:\Users\ibz\source\repos\Demo Project\Demo Project\obj\Debug\Demo Project.csproj.AssemblyReference.cache
+C:\Users\ibz\source\repos\Demo Project\Demo Project\obj\Debug\Demo Project.csproj.CoreCompileInputs.cache
+C:\Users\ibz\source\repos\Demo Project\Demo Project\obj\Debug\Demo Project.exe
+C:\Users\ibz\source\repos\Demo Project\Demo Project\obj\Debug\Demo Project.pdb

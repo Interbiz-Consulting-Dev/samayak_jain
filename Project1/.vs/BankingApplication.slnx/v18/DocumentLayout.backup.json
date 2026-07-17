@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\bankingapplication\\bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -15,7 +15,7 @@
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\menu\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\bankingapplication\\bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -54,8 +54,7 @@
               "RelativeToolTip": "BankingApplication\\Interfaces\\IRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T10:35:59.293Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-13T10:35:59.293Z"
             },
             {
               "$type": "Document",
@@ -128,8 +127,7 @@
               "RelativeToolTip": "BankingApplication\\Menu\\MenuManager.cs",
               "ViewState": "AgIAAJgAAAAAAAAAAAAowLIAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-11T12:19:25.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-11T12:19:25.81Z"
             },
             {
               "$type": "Document",
@@ -141,8 +139,7 @@
               "RelativeToolTip": "BankingApplication\\Exceptions\\CustomExceptions.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAA3wDUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T12:03:30.445Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-13T12:03:30.445Z"
             }
           ]
         }

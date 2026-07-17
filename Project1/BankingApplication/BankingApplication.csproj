@@ -45,6 +45,7 @@
   <ItemGroup>
     <Compile Include="Enums\CommonEnums.cs" />
     <Compile Include="Exceptions\CustomExceptions.cs" />
+    <Compile Include="Extensions\CommonExtensions.cs" />
     <Compile Include="Interfaces\IAccount.cs" />
     <Compile Include="Interfaces\IRepository.cs" />
     <Compile Include="Menu\MenuManager.cs" />

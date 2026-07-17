@@ -1,38 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\",
+  "WorkspaceRootPath": "C:\\Users\\ibz\\source\\repos\\Project1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\bankingapplication\\bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\exceptions\\customexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\exceptions\\customexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\menu\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\menu\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\project1\\bankingapplication\\extensions\\commonextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\extensions\\commonextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\project1\\bankingapplication\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|c:\\users\\ibz\\source\\repos\\project1\\bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\models\\currentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\models\\currentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\menu\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\menu\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\BankingApplication\\bankingapplication\\enums\\commonenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\enums\\commonenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\enums\\commonenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\exceptions\\customexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\exceptions\\customexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|C:\\Users\\ibz\\source\\repos\\Project1\\bankingapplication\\models\\currentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{040CE93F-599D-4C14-9AEE-787142C27215}|BankingApplication\\BankingApplication.csproj|solutionrelative:bankingapplication\\models\\currentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,15 +50,54 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "BankingApplication\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Services\\CustomerService.cs",
+              "RelativeToolTip": "BankingApplication\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T06:09:36.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommonExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Extensions\\CommonExtensions.cs",
+              "RelativeDocumentMoniker": "BankingApplication\\Extensions\\CommonExtensions.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Extensions\\CommonExtensions.cs",
+              "RelativeToolTip": "BankingApplication\\Extensions\\CommonExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T06:07:17.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Menu\\MenuManager.cs",
+              "RelativeDocumentMoniker": "BankingApplication\\Menu\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Menu\\MenuManager.cs",
+              "RelativeToolTip": "BankingApplication\\Menu\\MenuManager.cs",
+              "ViewState": "AgIAAAABAAAAAAAAAAAIwLIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T12:19:25.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Interfaces\\IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Interfaces\\IRepository.cs",
               "RelativeDocumentMoniker": "BankingApplication\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Interfaces\\IRepository.cs",
               "RelativeToolTip": "BankingApplication\\Interfaces\\IRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -58,11 +105,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "CurrentAccount.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\CurrentAccount.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\CurrentAccount.cs",
               "RelativeDocumentMoniker": "BankingApplication\\Models\\CurrentAccount.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\CurrentAccount.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\CurrentAccount.cs",
               "RelativeToolTip": "BankingApplication\\Models\\CurrentAccount.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAgwB4AAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -70,35 +117,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Loan.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\Loan.cs",
-              "RelativeDocumentMoniker": "BankingApplication\\Models\\Loan.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\Loan.cs",
-              "RelativeToolTip": "BankingApplication\\Models\\Loan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-11T12:38:10.334Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Person.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\Person.cs",
-              "RelativeDocumentMoniker": "BankingApplication\\Models\\Person.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Models\\Person.cs",
-              "RelativeToolTip": "BankingApplication\\Models\\Person.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBMAAAAYAAAAAAAAAA==",
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "BankingApplication\\Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\Loan.cs",
+              "RelativeToolTip": "BankingApplication\\Models\\Loan.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwAgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T10:17:46.167Z"
+              "WhenOpened": "2026-07-11T12:38:10.334Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "BankingApplication\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Models\\Person.cs",
+              "RelativeToolTip": "BankingApplication\\Models\\Person.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T10:17:46.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Program.cs",
               "RelativeDocumentMoniker": "BankingApplication\\Program.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Program.cs",
               "RelativeToolTip": "BankingApplication\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -107,35 +156,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "CommonEnums.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Enums\\CommonEnums.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Enums\\CommonEnums.cs",
               "RelativeDocumentMoniker": "BankingApplication\\Enums\\CommonEnums.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Enums\\CommonEnums.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Enums\\CommonEnums.cs",
               "RelativeToolTip": "BankingApplication\\Enums\\CommonEnums.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-11T12:46:17.007Z"
+              "WhenOpened": "2026-07-11T12:46:17.007Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MenuManager.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Menu\\MenuManager.cs",
-              "RelativeDocumentMoniker": "BankingApplication\\Menu\\MenuManager.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Menu\\MenuManager.cs",
-              "RelativeToolTip": "BankingApplication\\Menu\\MenuManager.cs",
-              "ViewState": "AgIAAJgAAAAAAAAAAAAowLIAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-11T12:19:25.81Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "CustomExceptions.cs",
-              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Exceptions\\CustomExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Exceptions\\CustomExceptions.cs",
               "RelativeDocumentMoniker": "BankingApplication\\Exceptions\\CustomExceptions.cs",
-              "ToolTip": "C:\\Users\\ibz\\source\\repos\\BankingApplication\\BankingApplication\\Exceptions\\CustomExceptions.cs",
+              "ToolTip": "C:\\Users\\ibz\\source\\repos\\Project1\\BankingApplication\\Exceptions\\CustomExceptions.cs",
               "RelativeToolTip": "BankingApplication\\Exceptions\\CustomExceptions.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAA3wDUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

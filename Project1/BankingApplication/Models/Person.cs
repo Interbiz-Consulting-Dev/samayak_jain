@@ -1,6 +1,7 @@
 ﻿using BankingApplication.Enums;
 using BankingApplication.Structs;
 using System;
+using BankingApplication.Extensions;
 
 namespace BankingApplication.Models
 {
@@ -17,7 +18,7 @@ namespace BankingApplication.Models
         protected Person(string personId, string name, int age, Gender gender, string phoneNumber, string email, Address address)
         {
             PersonId = personId;
-            Name = name;
+            Name = name.ToTitleCase();
             Age = age;
             Gender = gender;
             PhoneNumber = phoneNumber;

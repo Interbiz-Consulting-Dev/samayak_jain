@@ -1,4 +1,5 @@
 ﻿using BankingApplication.Exceptions;
+using BankingApplication.Extensions;
 using BankingApplication.Models;
 using BankingApplication.Repositories;
 using System;
@@ -16,6 +17,10 @@ namespace BankingApplication.Services
         public void RegisterCustomer(Customer customer)
         {
             Customer existing = customerRepository.GetById(customer.CustomerId);
+            if (!customer.PanNumber.IsValidPAN())
+            {
+                throw new Exception("Invalid PAN Number.");
+            }
             Customer existingPan = customerRepository.GetByPAN(customer.PanNumber);
             if (existing != null)
             {
